@@ -1,8 +1,7 @@
 ## Erstellen eines Eintrages per Flow, wobei das Due Date automatisch in eine Woche gelegt wird
 ### Szenario
 In diesem Lab werden wir wieder einen Eintrag erstellen wobei das Wiedervorlagedatum automatisch auf eine Woche ab dem aktuellen Datum gesetzt wird. Dazu werden wir mit einer Variablen und mit Formeln arbeiten.
-:::
----
+
 ### Aufgabe 1 – Der Sharepoint Liste ein Feld Wiedervorlage hinzufügen.
 1. [ ] Wechseln Sie in den Browser Tab, in dem Ihre SharePoint-Website offen ist. Unterhalb der Liste befindet sich ein Scrollbalken. Scrollen Sie mit diesem ganz nach rechts. In der Zeile der Spaltenüberschriften ist der letzte Eintrag **+ Add column**. Eventuell ist dieser abgeschnitten. Klicken Sie darauf.
 2. [ ] Klicken Sie in der Liste der Datentypen auf den dritten Eintrag, **Date and Time** und **Next**.
