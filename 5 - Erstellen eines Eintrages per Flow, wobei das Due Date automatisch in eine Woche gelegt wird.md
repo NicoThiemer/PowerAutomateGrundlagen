@@ -1,5 +1,4 @@
 ## Erstellen eines Eintrages per Flow, wobei das Due Date automatisch in eine Woche gelegt wird
-::: secondary
 ### Szenario
 In diesem Lab werden wir wieder einen Eintrag erstellen wobei das Wiedervorlagedatum automatisch auf eine Woche ab dem aktuellen Datum gesetzt wird. Dazu werden wir mit einer Variablen und mit Formeln arbeiten.
 :::
